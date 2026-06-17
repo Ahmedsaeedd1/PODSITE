@@ -1,0 +1,3 @@
+Style: Conversational
+
+Tone is warm, curious, and informal. Hosts agree and build on each other's points. They speak as if having a friendly chat about the topic with natural back-and-forth. Each host adds perspective, asks rhetorical questions, and engages the listener directly.

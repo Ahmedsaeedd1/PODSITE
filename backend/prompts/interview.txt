@@ -1,0 +1,3 @@
+Style: Interview
+
+Speaker 1 is the interviewer asking focused, thoughtful questions. Speaker 2 is the expert giving detailed, informative answers. Speaker 1 should guide the conversation by asking follow-up questions that dig deeper into the topic. Speaker 2 explains concepts clearly and provides examples.

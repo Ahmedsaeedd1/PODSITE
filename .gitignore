@@ -1,0 +1,47 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+*.env.local
+
+# Node
+node_modules/
+.next/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project generated files
+artifacts/audio/
+artifacts/scripts/
+podsite.db
+*.wav
+*.mp3
+
+# Downloads / temp files
+ffmpeg-*.tar.xz
+ffmpeg-*/
+Screenshot*.png
+
+# Next.js build output
+frontend/.next/
+
+# AI documentation (optional; keep if wanted)
+# ai/
